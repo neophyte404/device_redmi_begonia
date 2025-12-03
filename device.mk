@@ -412,3 +412,7 @@ PRODUCT_PACKAGES += \
 
 # Inherit vendor
 $(call inherit-product, vendor/redmi/begonia/begonia-vendor.mk)
+
+# Remove unwanted packages
+PRODUCT_PACKAGES += \
+    removepackages
