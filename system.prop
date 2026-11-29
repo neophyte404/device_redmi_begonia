@@ -1,3 +1,10 @@
+# Arrow Stuf
+ro.ext.model=M1906G7G
+ro.ext.processor=Mediatek Helio G90T
+ro.ext.battery=4500
+ro.ext.camera.front=20
+ro.ext.camera.rear=64
+
 # Audio
 ro.audio.silent=0
 ro.config.vc_call_vol_steps=7
