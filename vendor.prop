@@ -189,15 +189,6 @@ persist.vendor.ims.disableQXDMLogs=1
 # IPO
 sys.ipo.disable=1
 
-# LMK
-ro.lmk.kill_timeout_ms=100
-ro.lmk.psi_complete_stall_ms=70
-ro.lmk.psi_partial_stall_ms=70
-ro.lmk.swap_free_low_percentage=30
-ro.lmk.swap_util_max=90
-ro.lmk.thrashing_limit=30
-ro.lmk.thrashing_limit_decay=2
-
 # Media
 media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.vendor.mtk_config_max_dram_size=0x800000000
@@ -312,11 +303,6 @@ ro.vendor.wfd.dummy.enable=1
 ro.vendor.wfd.iframesize.level=0
 vendor.connsys.driver.ready=no
 wifi.concurrent.interface=
-
-# ZRAM
-ro.zram.mark_idle_delay_mins=60
-ro.zram.first_wb_delay_mins=1440
-ro.zram.periodic_wb_delay_hours=2
 
 # Zygote
 zygote.critical_window.minute=10
