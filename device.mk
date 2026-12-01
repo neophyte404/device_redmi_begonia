@@ -271,6 +271,7 @@ PRODUCT_PACKAGES += \
     init.sensor_1_0.rc \
     fstab.mt6785 \
     fstab.mt6785_ramdisk \
+    fstab.zram \
     ueventd.mt6785.rc
 
 # Radio
