@@ -7,3 +7,4 @@ git clone --depth=1 https://github.com/neophyte404/hardware_mediatek hardware/me
 git clone --depth=1 https://github.com/neophyte404/packages_apps_RevampedFMRadio packages/apps/RevampedFMRadio
 git clone --depth=1 https://github.com/neophyte404/vendor_private vendor/private
 git clone --depth=1 https://gitlab.com/Panchajanya1999/azure-clang prebuilts/clang/host/linux-x86/clang-azure
+export RELAX_USES_LIBRARY_CHECK=true
