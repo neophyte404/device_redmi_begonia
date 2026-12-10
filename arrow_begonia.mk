@@ -21,6 +21,9 @@ TARGET_INCLUDE_PIXEL_CHARGER := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
 $(call inherit-product, vendor/arrow/config/common.mk)
 
+# Dolby
+TARGET_USE_DOLBY := true
+
 # Maintainer
 DEVICE_MAINTAINER := neophyte
 DEVICE_MAINTAINER_LINK := https://t.me/neophytexyz
